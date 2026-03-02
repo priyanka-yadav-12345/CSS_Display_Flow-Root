@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    text-align:center;
+}
+#parent{
+    width:600px;
+    margin:50px 20px;
+    border:2px solid #000;
+}
+.child{
+    width:100px;
+    height:100px;
+    background:red;
+   /* float:left;*/
+    display:flow-root;
+
+}
